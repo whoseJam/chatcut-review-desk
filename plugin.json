@@ -1,0 +1,13 @@
+{
+  "id": "chatcut.review",
+  "name": "Review Desk · 审片台",
+  "description": "导入客户意见，定位画面、跟踪修改、导出清单，按需交给项目 AI 处理。",
+  "version": "1.1.0",
+  "engines": {
+    "chatcut-plugin": "^0.1.0"
+  },
+  "entries": {
+    "host": "host.js",
+    "client": "client.jsx"
+  }
+}
